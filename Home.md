@@ -1,3 +1,2 @@
-Welcome to the Bauble wiki!
-
-[Icons.XML File Documentation](Icons.XML-File-Documentation)
+* [Licensing](Licensing)
+* [Icons.XML File Documentation](Icons.XML-File-Documentation)
