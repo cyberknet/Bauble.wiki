@@ -10,6 +10,7 @@ A shortcut icon launches a program. It is indicated the type attribute being set
 * **WorkingDirectory** - The fully qualified path the executable will launch in. This path may utilize environment variables. This is not necessarily the directory that the executable is in.
 * **Arguments** - Command line parameters to pass to the launching application. 
 Example
+```
   <Icon type="Bauble.Buttons.Shortcut">
     <Image>icons/Notepad.png</Image>
     <Text>Notepad</Text>
@@ -17,17 +18,22 @@ Example
     <WorkingDirectory>%HOMEDRIVE%%HOMEPATH%</WorkingDirectory>
     <Arguments></Arguments>
   </Icon>
+```
 
 ## Clock
 A clock icon shows an analog clock on the dock that is updated in real time. It is indicated the type attribute being set to Bauble.Buttons.Clock and has the following properties:
 
 * **Text** - A short description of the clock. Future versions may support an offset or timezone, in which case this text could be set to the name of the timezone being displayed. 
 Example
+```
 <Icon type="Bauble.Buttons.Clock">
     <Text>Clock</Text>
 </Icon>
+```
 
 ## Separator
 An icon that adds separation space allowing visual grouping. It is indicated the type attribute being set to Bauble.Buttons.Clock and has no properties. 
 Example
+```
 <Icon type="Bauble.Buttons.Separator"/>
+```
